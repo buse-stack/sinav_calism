@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ürün Yönetim Paneli</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        #aramaInput { margin-bottom: 20px; padding: 10px; width: 300px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f4f4f4; }
+        .stok-dusuk { background-color: #ffcccc; } /* Kırmızı */
+        .stok-normal { background-color: #ccffcc; } /* Yeşil */
+        img { border-radius: 4px; object-fit: cover; }
+    </style>
+</head>
+<body>
+
+    <h2>Kafe Stok Paneli</h2>
+    
+    <input type="text" id="aramaInput" placeholder="Ürün adı ara...">
+
+    <table id="urunTablosu">
+        <thead>
+            <tr>
+                <th>Görsel</th>
+                <th>Ürün Adı</th>
+                <th>Kategori</th>
+                <th>Stok</th>
+            </tr>
+        </thead>
+        <tbody id="tabloGövdesi">
+            </tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+
+
+
+
+
+</table>
+
+<hr>
+<h3>Yeni Ürün Ekle</h3>
+<form id="urunFormu">
+    <input type="text" id="yeniAd" placeholder="Ürün Adı" required>
+    <input type="number" id="yeniStok" placeholder="Stok Miktarı" required>
+    <select id="yeniKategori">
+        <option value="Yiyecek">Yiyecek</option>
+        <option value="İçecek">İçecek</option>
+        <option value="Tatlı">Tatlı</option>
+    </select>
+    <button type="submit">Ekle</button>
+</form>
+</html>
